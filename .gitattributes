@@ -1,0 +1,29 @@
+# Line endings: for the course kit and for your course repository.
+# Launchpad task 28 copies this file into your course repository.
+#
+# Git stores and checks out every text file with LF line endings, on Windows
+# too. Power BI Desktop writes its project files (.tmdl, .json, .pbir, .pbism,
+# .pbip) with CRLF; Git turns them into LF when you add them, so a diff shows
+# only the lines you really changed. Why that is safe: the kit's
+# setup/power-bi-project.md, "Line endings".
+* text=auto eol=lf
+
+# Files that are not text: Git never changes their bytes and never tries to
+# show a line-by-line diff of them.
+*.xlsx binary
+*.xlsm binary
+*.xls binary
+*.pbix binary
+*.pbit binary
+*.abf binary
+*.parquet binary
+*.duckdb binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.ico binary
+*.pdf binary
+*.zip binary
+*.gz binary

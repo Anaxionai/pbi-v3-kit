@@ -1,0 +1,13 @@
+// What: the measure that shows who the model thinks is signed in (display folder Security), for the Security test page
+// Task: P11 task 10
+// Model: SalesBoard.pbip (the P4 to P6 model)
+// Run: open DAX query view in Power BI Desktop, paste the whole file, select Run, then Update model with changes.
+//
+// Signed In As  The user principal name of the person viewing (for example uk-manager@<directory>.onmicrosoft.com).
+//               It is the value the Regional Manager role compares with Managers[manager_upn].
+//               In Desktop it shows your own sign-in, or the Other user you type in View as.
+//
+// The roles are not in this file: you write them in Modeling > Manage roles, then copy each rule into rls.md ## Roles.
+
+// TODO(task 10): DEFINE, then MEASURE Sales[Signed In As] with the DAX function that returns the user principal name.
+// TODO(task 10): EVALUATE a ROW with the one column "Signed In As".

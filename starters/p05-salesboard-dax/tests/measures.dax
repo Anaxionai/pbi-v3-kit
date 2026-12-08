@@ -1,0 +1,28 @@
+// What: the saved test suite for SalesBoard's measures: four EVALUATE tests
+// Task: P5 task 13
+// Run: open DAX query view in Power BI Desktop, paste the whole file and select Run.
+// Use the Result list to copy each grid into evidence.md (## Test 1 to ## Test 4).
+// Tests 1 to 3 are matched by tests/measures.sql; test 4 checks totals inside DAX.
+
+// Test 1: base and time measures by fiscal year.
+// Columns: fiscal_year, Revenue, Orders, Customers, Revenue YTD, Revenue LY, Revenue YoY %
+// TODO(task 13): EVALUATE SUMMARIZECOLUMNS by 'Date'[fiscal_year], ordered by fiscal_year.
+
+// Test 2: every calculation item by month, fiscal year 2012.
+// Columns: year, month, Time Calculation, Revenue
+// TODO(task 13): EVALUATE CALCULATETABLE ( SUMMARIZECOLUMNS ( ... ), 'Date'[fiscal_year] = 2012 ).
+
+// Test 3: shares and rank by country, fiscal year 2011.
+// Columns: country, Revenue, Revenue Share %, Country Rank
+// TODO(task 13): EVALUATE CALCULATETABLE ( SUMMARIZECOLUMNS ( Customer[country], ... ), 'Date'[fiscal_year] = 2011 ), ordered by rank.
+
+// Test 4: totals, one row of PASS or FAIL checks.
+// Columns: one per check, each PASS or FAIL
+//   Revenue equals the sum of Revenue over the countries.
+//   Revenue Share % over the countries adds up to 1.
+//   Revenue = Gross Revenue + Cancelled Revenue.
+// The shape of one check (VARs are worked out once, where they are defined):
+//   VAR <name> = <expression>
+//   ...
+//   RETURN ROW ( "<check name>", IF ( <condition>, "PASS", "FAIL" ), ... )
+// TODO(task 13): EVALUATE the ROW of three checks.

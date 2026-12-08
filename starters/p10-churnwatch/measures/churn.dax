@@ -1,0 +1,20 @@
+// What: the ChurnWatch measures and a check of the churn rate by month
+// Task: 8 (Customer Churn %: task 11)
+// Run: paste the whole file into DAX query view and select Run.
+// Write each measure as MEASURE '<Table>'[<Name>] = ... inside the DEFINE block.
+// Churn in this course is logo churn: cancelled plus expired, never paused.
+//
+// DEFINE
+//   TODO(task 8): MEASURE Subscribed at Start: distinct customers with a subscription that started
+//     before the first day of the month in the filter and has no end_date, or one not before that day.
+//     Read the first day into a variable first; the Date filter (on end_date) must not reach this count.
+//   TODO(task 8): MEASURE Churned Customers: subscriptions that ended in the month in the filter with
+//     status cancelled or expired.
+//   TODO(task 8): MEASURE Churn Rate: Churned Customers over Subscribed at Start.
+//   TODO(task 8): MEASURE Cohort Retention %: distinct Usage customers over the same count at
+//     Months Since Signup 0, for the sign-up month in the filter.
+//   TODO(task 11): MEASURE Customer Churn %: churned customers (Customers[Churned] = "Yes") over all
+//     customers in the filter, for example by segment.
+//
+// TODO(task 8): EVALUATE Subscribed at Start, Churned Customers and Churn Rate by Date[Month] for
+//   2025-11 to 2026-10. Paste the result in evidence.md beside your 01_logo_churn.sql result.

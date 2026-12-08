@@ -1,0 +1,6 @@
+// What: the six cards of the Overview page by fiscal year
+// Task: P4 task 26
+// Run: open DAX query view in Power BI Desktop, paste the whole file and select Run.
+// Compare the fiscal year 2011 row with the cards and with sql/check_page1.sql.
+// TODO(task 26): EVALUATE SUMMARIZECOLUMNS by 'Date'[fiscal_year] with Revenue, Orders, Customers,
+//   Average Order Value, Target and Revenue vs Target.

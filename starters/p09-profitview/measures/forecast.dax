@@ -1,0 +1,14 @@
+// What: last year's revenue and the growth on it (time intelligence, as in P5)
+// Task: 10
+// Run: paste the whole file into DAX query view and select Run. It uses the model's Revenue measure.
+// There is no Forecast measure: the forecast comes from Excel's FORECAST.ETS and the Analytics pane.
+//
+// The measures:
+//   Revenue LY      Revenue for the same dates one year earlier, through the marked Date table.
+//                   Edge case: blank in FY2024-25, the first year of data.
+//   Revenue YoY %   the change from Revenue LY to Revenue, as a share of Revenue LY
+//
+// TODO(task 10): DEFINE the two measures above.
+//
+// TODO(task 10): EVALUATE Revenue, Revenue LY and Revenue YoY % by Date[Month Start] for FY2025-26 only,
+//   in month order. Paste the result in evidence.md.

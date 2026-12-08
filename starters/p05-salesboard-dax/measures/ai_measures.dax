@@ -1,0 +1,16 @@
+// What: three measures written by a chat AI, as given and as fixed
+// Task: P5 task 14 (the AI move)
+// Run: open DAX query view in Power BI Desktop, paste the block you test and select Run.
+// Give the AI your table, column and measure names, never data. Log the move in AI_LOG.md.
+// Test each one with your queries from tests/measures.dax: fiscal April, a region filter,
+// the total row and December 2011. Paste each wrong and fixed result in evidence.md.
+
+// As given
+// TODO(task 14): paste the AI's three answers unchanged, renamed AI YTD, AI Share and AI Growth %.
+//   AI YTD       fiscal year to date, year ending 31 March
+//   AI Share     a country's share that a region slicer keeps at 100%
+//   AI Growth %  growth on last year in %
+
+// Fixed
+// TODO(task 14): each measure again with your fix and one comment line on what you changed.
+//   If one answer was right under every filter, keep it here unchanged and say so.

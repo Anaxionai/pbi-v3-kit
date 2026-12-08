@@ -1,0 +1,4 @@
+-- What: count and average order_value per channel and store, from read_csv('~/pbi-data/splittest/shop_orders.csv').
+-- Task: P8 task 11 (the second way to check the pivot in confounder.py).
+-- Run: duckdb -markdown -f sql/store_by_channel.sql (from splittest/).
+-- TODO(task 11): one SELECT; its numbers must match cell 4 of confounder.py.

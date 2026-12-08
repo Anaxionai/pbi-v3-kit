@@ -1,0 +1,32 @@
+// What: the calculation group Time Intelligence, column Time Calculation, kept as text
+// Task: P5 task 12
+// Run: open DAX query view in Power BI Desktop, paste the whole file and select Run.
+// The group itself is made in Model view (Calculation group); this file records each item and tests it.
+//
+// One comment block per item, in ordinal order. In every item, SELECTEDMEASURE () stands where
+// time.dax had [Revenue]. Write the first-sale and cut-off dates in full inside the items
+// (MAXX ( ALL ( Sales ), ... )), not as [Last Sale Date] or [First Sale Date].
+
+// Item: Current | Ordinal: 0
+// TODO(task 12): the formula.
+
+// Item: YTD | Ordinal: 1
+// TODO(task 12): the formula, from Revenue YTD.
+
+// Item: LY | Ordinal: 2
+// TODO(task 12): the formula, from the fair Revenue LY.
+
+// Item: YTD LY | Ordinal: 3
+// TODO(task 12): the formula, from Revenue YTD LY.
+
+// Item: YoY % | Ordinal: 4 | Dynamic format string: "0.0%"
+// TODO(task 12): the formula, from the guarded Revenue YoY %.
+
+// Item: Rolling 12M | Ordinal: 5
+// TODO(task 12): the formula, from Revenue R12M.
+
+// Item: 3M Average | Ordinal: 6
+// TODO(task 12): the formula, from Revenue 3M Avg.
+
+// Revenue by fiscal year and item.
+// TODO(task 12): EVALUATE SUMMARIZECOLUMNS by 'Date'[fiscal_year] and 'Time Intelligence'[Time Calculation] with Revenue.

@@ -1,0 +1,18 @@
+// What: the price-change scenario (display folder What-if) and one check by year
+// Task: 11
+// Run: paste the whole file into DAX query view and select Run. It uses the model's Actual, Revenue and
+// Gross Profit measures. The table Price Change and the measure Price Change Value are made by Desktop
+// (Modeling > New parameter > Numeric range): you do not write them, but list them in model.md.
+//
+// The measures:
+//   Product Sales                 Actual for account group 4100 Product sales
+//   Price Effect                  Product Sales times the slicer's value, read through [Price Change Value]
+//                                 (the measure, not the column Price Change[Price Change])
+//   Gross Profit After Change     Gross Profit plus Price Effect (same volume, same cost of goods)
+//   Gross Margin %                Gross Profit as a share of Revenue
+//   Gross Margin % After Change   Gross Profit After Change as a share of Revenue moved by Price Effect
+//
+// TODO(task 11): DEFINE the five measures above.
+//
+// TODO(task 11): EVALUATE the five measures by Fiscal Year with the price change at 0.05.
+//   Check FY2025-26 by hand: Gross Profit + 0.05 x Product Sales.

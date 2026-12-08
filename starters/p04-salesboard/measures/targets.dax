@@ -1,0 +1,9 @@
+// What: the target measures (display folder Targets), evaluated by fiscal year, country and day
+// Task: P4 task 23, 25, 26
+// Run: open DAX query view in Power BI Desktop, paste the whole file and select Run.
+// Target lives on the Targets table (the brief); Revenue vs Target on Sales, like every other SalesBoard measure.
+// TODO(task 23): DEFINE Target: the sum of Targets[target], blank when a single day is in the filter.
+// TODO(task 23): three EVALUATE queries: Target by 'Date'[fiscal_year], by Country[country], and by 'Date'[full_date].
+// TODO(task 26): DEFINE Revenue vs Target: revenue of named customers divided by Target, format 0.0%.
+//   Add a comment saying the target covers named customers only.
+// TODO(task 25): above each MEASURE line, a comment with its format and display folder.

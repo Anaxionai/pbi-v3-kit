@@ -1,0 +1,6 @@
+-- What: groups of fewer than 10 customers, by region and by region and age band
+-- Task: 12
+-- Run: duckdb -markdown -f churnwatch/sql/06_small_groups.sql
+-- Reads: '~/pbi-data/churnwatch/customers.csv' (no name, email or phone column in the result)
+-- TODO(task 12): every region with fewer than 10 customers, and every region and age band pair with
+--   fewer than 10 customers, with its customer count.

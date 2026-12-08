@@ -1,0 +1,25 @@
+// What: the P&L measures (display folder P&L) and two checks that the P&L adds up
+// Task: 8
+// Run: paste the whole file into DAX query view and select Run.
+// Write each measure as DEFINE MEASURE '<Table>'[<Name>] = ... (keep it on the same table as in your model),
+// then the two EVALUATE queries below the DEFINE block.
+//
+// The measures, in this order:
+//   Actual Raw        the plain sum of Ledger[amount] (debits +, credits -), with no sign applied
+//   Actual            Actual Raw shown with the account's own sign: Account[sign] when one sign is in
+//                     the filter, else the PL sign -1, so the matrix Total row is net profit.
+//                     Edge case: on Revenue lines it must come out positive.
+//   Revenue           the Revenue accounts only, shown as a positive number
+//   Cost of Sales     the COGS accounts only, positive
+//   Gross Profit      minus Actual Raw over Revenue and COGS together
+//   Operating Profit  minus Actual Raw over Revenue, COGS and Opex together
+//   Net Profit        minus Actual Raw over every account
+//
+// TODO(task 8): DEFINE the seven measures above.
+//
+// TODO(task 8): first EVALUATE: one row per Fiscal Year with each section's Actual (Revenue,
+//   Cost of sales, Operating expenses, Other income and expense), Net Profit, and
+//   Net Profit - (Revenue - Cost of sales - Operating expenses + Other), which must be 0.
+//
+// TODO(task 8): second EVALUATE: one row per Fiscal Year and Section with the section's Actual next to
+//   SUMX(VALUES(Account[Account Group]), [Actual]). The two columns must be equal.

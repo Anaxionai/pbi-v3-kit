@@ -1,0 +1,20 @@
+// What: budget against actual (display folder Variance) and one check by group and year
+// Task: 9
+// Run: paste the whole file into DAX query view and select Run. It uses the model's Actual and
+// Actual Raw measures from task 8.
+//
+// The measures, in this order:
+//   Budget Raw        the plain sum of Budget[amount], but BLANK when 'Date'[Date] or Account[Account]
+//                     is filtered: the budget has no day grain and no account grain (ISFILTERED)
+//   Budget            Budget Raw shown with the account's sign, the same way as Actual
+//   Variance          Actual minus Budget; blank when there is no budget
+//   Variance %        Variance as a share of the absolute Budget
+//   Variance Is Good  blank without a budget; 1 when the raw actual is below the raw budget
+//                     (more income or less cost), else 0. Comment why one rule fits every line.
+//                     Edge case: a blank equals 0 in a comparison, so test for blank first.
+//   Variance Colour   a green hex code for 1, a red hex code for 0
+//
+// TODO(task 9): DEFINE the six measures above.
+//
+// TODO(task 9): EVALUATE Actual, Budget, Variance, Variance % and Variance Is Good by Account Group and
+//   Fiscal Year, in P&L order. Paste the result in evidence.md.

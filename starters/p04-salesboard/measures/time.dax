@@ -1,0 +1,8 @@
+// What: Revenue by Ship Date (display folder Time), evaluated by year and month
+// Task: P4 task 22, 24, 25
+// Run: open DAX query view in Power BI Desktop, paste the whole file and select Run.
+// The measure counts sales on the day they shipped: the inactive relationship Sales[ship_date_key] to 'Date'[date_key].
+// TODO(task 22): DEFINE the measure Revenue by Ship Date on Sales.
+// TODO(task 22): EVALUATE by 'Date'[year] and 'Date'[month], with the amount by invoice date beside it.
+// TODO(task 24): change the measure to use [Revenue].
+// TODO(task 25): above each MEASURE line, a comment with its format and display folder.

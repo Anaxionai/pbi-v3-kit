@@ -1,0 +1,6 @@
+// What: row counts and amount totals of the two facts, as the model holds them
+// Task: 7
+// Run: paste into DAX query view and select Run. Compare with sql/row_counts.sql.
+//
+// TODO(task 7): EVALUATE ROW with four columns: the row count of Ledger, the SUM of Ledger[amount],
+//   the row count of Budget and the SUM of Budget[amount]. Paste the result in evidence.md under ## DAX.

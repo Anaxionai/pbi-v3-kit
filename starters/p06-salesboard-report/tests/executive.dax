@@ -1,0 +1,13 @@
+// What: the four KPI cards of the Executive page for fiscal year 2012, to compare with the numbers the cards show
+// Task: P6 task 10
+// Run: open DAX query view in Power BI Desktop, paste the whole file and select Run.
+// The cards keep `Unknown` (customer -1); only the country chart and the top 10 table leave it out.
+// Solved part: the query shape and the Orders column, to copy the style from.
+EVALUATE
+CALCULATETABLE (
+    ROW (
+        "Orders", [Orders]
+        // TODO(task 10): add the other three cards: Revenue YTD, Revenue YoY % and Revenue vs Target.
+    ),
+    'Date'[fiscal_year] = 2012
+)

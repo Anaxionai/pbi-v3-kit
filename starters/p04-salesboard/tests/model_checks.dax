@@ -1,0 +1,5 @@
+// What: the hidden columns, the sort column and every measure's format and display folder, from the INFO functions
+// Task: P4 task 25
+// Run: open DAX query view in Power BI Desktop, paste the whole file and select Run.
+// TODO(task 25): EVALUATE the columns that are hidden or have a sort-by column (INFO.VIEW.COLUMNS).
+// TODO(task 25): EVALUATE every measure with its table, format string and display folder (INFO.VIEW.MEASURES).

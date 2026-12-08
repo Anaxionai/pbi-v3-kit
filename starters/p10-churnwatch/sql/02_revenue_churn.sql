@@ -1,0 +1,9 @@
+-- What: revenue churn per month, Nov 2025 to Oct 2026
+-- Task: 7
+-- Run: duckdb -markdown -f churnwatch/sql/02_revenue_churn.sql
+-- Reads: '~/pbi-data/churnwatch/subscriptions.csv' and '~/pbi-data/churnwatch/payments.csv'
+-- Revenue churn: amount summed over every payment row (any status, failed too) billed in the month to
+--   that month's churners (cancelled or expired), over the same sum for customers subscribed at the start.
+-- Read amount as an exact decimal, for example types = {'amount': 'DECIMAL(10,2)'}.
+-- TODO(task 7): one row per month with month, the billed amount at the start, the lost amount and
+--   revenue_churn_pct.
