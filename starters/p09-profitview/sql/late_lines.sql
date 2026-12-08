@@ -1,0 +1,8 @@
+-- What: ledger lines keyed in a later month than the month of their posting_date
+-- Task: 12
+-- Run: duckdb -markdown -f profitview/sql/late_lines.sql
+-- Reads: '~/pbi-data/profitview/gl_lines.csv'
+-- Types in read_csv: ids as VARCHAR, amount as DECIMAL(18,2).
+-- The finance team closes each month on the 5th of the next month (the data README).
+-- TODO(task 12): every line whose entered_date falls in a later month than its posting_date,
+--   with its id, journal, both dates, account, cost centre, amount and description.

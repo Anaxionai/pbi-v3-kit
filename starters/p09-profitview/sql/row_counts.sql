@@ -1,0 +1,10 @@
+-- What: row counts and amount totals of the ledger and the budget, read with exact types
+-- Task: 7
+-- Run: duckdb -markdown -f profitview/sql/row_counts.sql
+-- Reads: '~/pbi-data/profitview/gl_lines.csv' and '~/pbi-data/profitview/budget.csv'
+-- Types in read_csv (the data README): ids as VARCHAR, amount as DECIMAL(18,2), for example
+--   types = {'account_id': 'VARCHAR', 'amount': 'DECIMAL(18,2)'}
+-- Each key in types must be a column of the file you read: budget.csv has account_group_id, not
+--   account_id, and DuckDB stops with a COLUMN_TYPES error on a name the file does not have.
+-- A sum ending in digits such as .6400007 means amount was read as a float.
+-- TODO(task 7): one statement that returns, for Ledger and for Budget, the row count and the sum of amount.

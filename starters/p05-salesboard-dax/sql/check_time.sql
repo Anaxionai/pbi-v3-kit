@@ -1,0 +1,11 @@
+-- What: revenue by month with fiscal year to date, a fair last year, year to date last year and growth, to match measures/time.dax.
+-- Task: P5 task 10
+-- Run from the task folder:
+--   sqlcmd -S localhost\\SQLEXPRESS -E -d shopquery -i salesboard/sql/check_time.sql -W -s "|"
+-- T-SQL on the P3 report views only. Keywords in upper case; name every column you select.
+-- Fiscal years run April to March (fiscal_month 1 = April). Last year counts only days up to
+-- DATEADD(YEAR, -1, <the last sale date>). Growth is blank where last year starts before the first sale.
+
+-- TODO(task 10): monthly revenue by year and month, with fiscal_year and fiscal_month.
+-- TODO(task 10): fiscal YTD with SUM(...) OVER (PARTITION BY fiscal_year ORDER BY fiscal_month).
+-- TODO(task 10): last year's revenue for the same month, capped at the cut-off, then its fiscal YTD and the growth %.

@@ -1,0 +1,7 @@
+// What: the baseline results by year: Revenue, Units and Orders, before any change to the scale model
+// Task: P13 task 7 (step 11)
+// Model: scale/SalesBoardScale.pbip. Run: open DAX query view, paste the whole file and select Run.
+// Paste the result as text under baseline.md ## Baseline results. Tasks 9 and 13 compare with it to the penny.
+// Revenue, Units and Orders are your P4 measures in measures/base.dax: use them, do not write new sums.
+
+// TODO(task 7): EVALUATE SUMMARIZECOLUMNS by 'Date'[year] with "Revenue", "Units" and "Orders", ordered by year.

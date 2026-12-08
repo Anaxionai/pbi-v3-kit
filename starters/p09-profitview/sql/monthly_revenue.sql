@@ -1,0 +1,9 @@
+-- What: revenue by month start for the forecast, written to monthly_revenue.csv
+-- Task: 10
+-- Run: duckdb -markdown -f profitview/sql/monthly_revenue.sql
+-- Reads: '~/pbi-data/profitview/gl_lines.csv' and '~/pbi-data/profitview/chart_of_accounts.csv'
+-- Writes: '~/pbi-data/profitview/monthly_revenue.csv' with a header row: 24 rows, April 2024 to March 2026
+-- Types in read_csv: ids as VARCHAR, amount as DECIMAL(18,2).
+-- DuckDB's date_trunc returns a TIMESTAMP: cast the month to DATE, or Excel sees times after the dates.
+-- TODO(task 10): a COPY (...) TO ... (HEADER) statement: the first day of each month and the revenue
+--   of that month (minus the sum of amount over the Revenue accounts), in month order.

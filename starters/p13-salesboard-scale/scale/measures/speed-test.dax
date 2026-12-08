@@ -1,0 +1,22 @@
+// What: the three slow Speed test measures (display folder Speed test), for the Speed test page
+// Task: P13 task 10 (steps 2 to 5); task 11 replaces formulas here with their rewrites, keeping the names
+// Model: scale/SalesBoardScale.pbip. Run: open DAX query view, paste the whole file, select Run,
+// then Update model with changes. Set each measure's display folder to Speed test (Model view, Properties).
+// The three measures are given in task 10's brief, word for word, and are written slowly on purpose.
+// They are not answers: task 10 times them and task 11 rewrites the slow ones.
+// A DEFINE block runs only with an EVALUATE after it: until you add yours (TODO below), Desktop reports an error.
+DEFINE
+    MEASURE Sales[UK Revenue Filter] =
+        CALCULATE ( [Revenue], FILTER ( Sales, RELATED ( Customer[country] ) = "United Kingdom" ) )
+    MEASURE Sales[Bulk Lines] =
+        SUMX ( Sales, IF ( Sales[quantity] >= 12, 1 ) )
+    MEASURE Sales[Products Above Average] =
+        COUNTROWS (
+            FILTER (
+                VALUES ( Product[description] ),
+                [Revenue] > AVERAGEX ( VALUES ( Product[description] ), [Revenue] )
+            )
+        )
+
+// TODO(task 10): EVALUATE the three measures, for example a ROW for the whole data, and each as the page shows it.
+// TODO(task 11): after the rewrites, replace each rewritten formula above with its v2 from tests/rewrite.dax, same name.

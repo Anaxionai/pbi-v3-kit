@@ -1,0 +1,10 @@
+-- What: logo churn per month, Nov 2025 to Oct 2026, beside naive churn
+-- Task: 7
+-- Run: duckdb -markdown -f churnwatch/sql/01_logo_churn.sql
+-- Reads: '~/pbi-data/churnwatch/subscriptions.csv'
+-- Subscribed at the start of a month: distinct customers with start_date before the month's first day
+--   and end_date empty or not before it.
+-- Logo churn: subscriptions that ended in the month as cancelled or expired, over subscribed at the start.
+-- Naive churn: every end in the month, paused included (the trap).
+-- TODO(task 7): one row per month with month, subscribed_at_start, cancelled, expired, paused,
+--   logo_churn_pct and naive_churn_pct. No SELECT *.

@@ -1,0 +1,8 @@
+-- What: every reversal line joined to the journal it reverses, with both dates
+-- Task: 12
+-- Run: duckdb -markdown -f profitview/sql/reversals.sql
+-- Reads: '~/pbi-data/profitview/gl_lines.csv'
+-- Types in read_csv: ids as VARCHAR, amount as DECIMAL(18,2).
+-- A reversal's description reads 'Reversal of <journal_id>'.
+-- TODO(task 12): every line whose description starts 'Reversal of', next to the line of the journal it
+--   reverses: both journal ids, both posting dates, the account, the cost centre and both amounts.

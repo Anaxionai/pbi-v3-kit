@@ -1,0 +1,25 @@
+// What: two shares of revenue and a country rank (display folder Shares and ranks)
+// Task: P5 task 9
+// Run: open DAX query view in Power BI Desktop, paste the whole file and select Run.
+// Proved by sql/check_shares.sql (fiscal year 2011, the top 10 countries).
+//
+// Measures (all on Sales):
+//   Revenue Share %              Revenue as a share of all customers' revenue: a region slicer does not change what it divides by.
+//   Revenue Share of Selected %  Revenue as a share of what the slicers show: under a region filter the countries add up to 100%.
+//   Country Rank                 1 for the country with the most revenue among the countries shown; blank on the total row.
+// Both shares are 100% on a row with no country. Format: Percentage.
+
+// TODO(task 9): DEFINE, then MEASURE Sales[Revenue Share %] with DIVIDE and REMOVEFILTERS on Customer.
+// TODO(task 9): MEASURE Sales[Revenue Share of Selected %], the same with ALLSELECTED.
+// TODO(task 9): MEASURE Sales[Country Rank] with RANKX over the selected countries, blank unless Customer[country] is in scope.
+
+// Shares FY2011: the three measures by country, fiscal year 2011 only.
+// TODO(task 9): EVALUATE CALCULATETABLE ( SUMMARIZECOLUMNS ( Customer[country], ... ), 'Date'[fiscal_year] = 2011 ), ordered by rank.
+
+// Shares in one region: the same query with a second filter.
+// TODO(task 9): the same EVALUATE with one Customer[region] value as a second CALCULATETABLE filter.
+
+// Total row: no country.
+// TODO(task 9): EVALUATE a ROW of the three measures.
+
+// After Update model with changes: Display folder Shares and ranks for the three measures.

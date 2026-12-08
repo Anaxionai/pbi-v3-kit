@@ -1,0 +1,13 @@
+-- What: control totals per monthly ledger file in bronze: the month in the file name, lines and amount
+-- Task: P12 task 7
+-- Run it in ~/pbi-data/profitview (the folder that holds ledger/). From your task folder in Git Bash:
+--   cd ~/pbi-data/profitview && duckdb -markdown < "$OLDPWD/profitview/fabric/sql/bronze_files.sql"; cd -
+-- DuckDB. Keywords in upper case; name every column you select.
+-- Read the files with read_csv('ledger/*.csv', filename = true, types = {...}):
+--   types = {'account_id': 'VARCHAR', 'amount': 'DECIMAL(18,2)'} reads ids as text and amount exactly.
+--   A sum that ends in .6400007 means amount was read as a float.
+-- parse_filename(filename, true) gives the file name without its folder and without .csv: 2024-04.
+-- Expected: one row per file (24 rows), and a total row that equals all of gl_lines.csv.
+
+-- TODO(task 7): file_month, line count and SUM(amount) per file, ordered by file_month.
+-- TODO(task 7): a total row (UNION ALL, or a second query) with all lines and the whole sum.

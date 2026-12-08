@@ -1,0 +1,17 @@
+{
+  "$schema": "https://raw.githubusercontent.com/microsoft/powerbi-desktop-samples/main/Report%20Theme%20JSON%20Schema/reportThemeSchema-2.159.json",
+  "name": "SalesBoard",
+  "dataColors": ["#999999"],
+  "background": "#FFFFFF",
+  "foreground": "#999999",
+  "tableAccent": "#999999",
+  "good": "#999999",
+  "neutral": "#999999",
+  "bad": "#999999",
+  "textClasses": {
+    "callout": { "fontFace": "Segoe UI", "fontSize": 12, "color": "#999999" },
+    "title": { "fontFace": "Segoe UI", "fontSize": 12, "color": "#999999" },
+    "header": { "fontFace": "Segoe UI", "fontSize": 12, "color": "#999999" },
+    "label": { "fontFace": "Segoe UI", "fontSize": 12, "color": "#999999" }
+  }
+}

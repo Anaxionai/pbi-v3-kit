@@ -1,0 +1,6 @@
+-- What: strike rate per batter in 2022 to 2026, wides left out, batters with at least 500 balls faced.
+-- Task: P7 task 24 (the same answer in DuckDB and pandas).
+-- Data: read_csv('~/pbi-data/matchstats/balls-2022-2026.csv'), written by task 22.
+-- Run: duckdb -markdown -c ".read sql/check.sql" (from matchstats/).
+-- TODO(task 24): one SELECT with runs, balls and strike_rate rounded to 1 decimal, grouped by
+-- batter, HAVING at least 500 balls, ORDER BY strike_rate DESC, batter.

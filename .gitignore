@@ -1,0 +1,48 @@
+# What Git leaves out: for the course kit and for your course repository.
+# Launchpad task 28 copies this file into your course repository.
+# Checked on 25 November 2026.
+
+# Data stays out of Git. Kit scripts write it to ~/pbi-data/, outside every
+# repository; these lines catch a copy that lands in a repository by mistake.
+data/
+*.duckdb
+*.duckdb.wal
+*.parquet
+*.zip
+*.csv.part
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Power BI: from P4 every report is a Power BI project (.pbip) whose text
+# files are committed. Never commit a .pbix or a .pbit.
+*.pbix
+*.pbit
+# The next two lines are Microsoft's own: Power BI Desktop writes them into the
+# .gitignore it creates when you save a project (Microsoft Learn, "Power BI
+# Desktop projects (PBIP)"). localSettings.json holds your own settings;
+# cache.abf is a copy of the model's data.
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+
+# Office lock files (Excel makes ~$name.xlsx while a workbook is open)
+~$*
+
+# Secrets: none of the course's products needs one. Never commit a password.
+.env
+
+# Editors and Windows
+.vscode/
+Thumbs.db
+desktop.ini
+
+# The kit's own data/ folder (scripts, small course files and READMEs) is
+# committed. This line keeps only the top-level data/ folder; every other
+# data/ folder stays ignored. In your course repository, keep data in
+# ~/pbi-data/ and never make a data/ folder at the top of the repository.
+!/data/

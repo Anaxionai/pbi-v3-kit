@@ -1,0 +1,9 @@
+-- What: actual per account group and financial year, with the group's sign, to reconcile the P&L matrix
+-- Task: 12
+-- Run: duckdb -markdown -f profitview/sql/reconcile_pnl.sql
+-- Reads: '~/pbi-data/profitview/gl_lines.csv' and '~/pbi-data/profitview/chart_of_accounts.csv'
+-- Types in read_csv: ids as VARCHAR, amount as DECIMAL(18,2).
+-- The financial year runs April to March: FY2024-25 and FY2025-26.
+-- TODO(task 12): one row per account group and financial year, in P&L order (sort_order):
+--   the group's line count and its actual, the sum of amount times the group's sign.
+--   It must return the same numbers as tests/reconcile.dax.

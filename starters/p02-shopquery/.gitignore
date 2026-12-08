@@ -1,0 +1,4 @@
+# Data and databases stay out of Git: they live in ~/pbi-data/ (retail/ and shopquery/).
+data/
+*.duckdb
+*.duckdb.wal

@@ -1,0 +1,7 @@
+// What: Actual by account group and financial year, to reconcile the P&L with the ledger files
+// Task: 12
+// Run: paste into DAX query view and select Run. Compare with sql/reconcile_pnl.sql, row by row.
+// It uses the model's Actual measure (task 8).
+//
+// TODO(task 12): EVALUATE Actual by Account Group and Fiscal Year, in the same order as
+//   sql/reconcile_pnl.sql (P&L order, then year). Paste both results under ## Reconciliation in evidence.md.

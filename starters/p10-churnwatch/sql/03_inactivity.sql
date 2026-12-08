@@ -1,0 +1,8 @@
+-- What: 30-day inactivity per month, Nov 2025 to Oct 2026
+-- Task: 7
+-- Run: duckdb -markdown -f churnwatch/sql/03_inactivity.sql
+-- Reads: '~/pbi-data/churnwatch/subscriptions.csv' and '~/pbi-data/churnwatch/usage_monthly.csv'
+-- Inactivity: customers subscribed the whole month (subscribed at the start, no end in the month)
+--   with 0 sessions in that month, over all such customers.
+-- TODO(task 7): one row per month with month, the whole-month customers, the inactive customers and
+--   inactivity_pct.

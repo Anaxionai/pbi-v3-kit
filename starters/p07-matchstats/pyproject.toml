@@ -1,0 +1,19 @@
+[project]
+name = "matchstats"
+version = "0.1.0"
+description = "MatchStats: Python and pandas on IPL ball-by-ball data (PBI-V3 P7)"
+requires-python = ">=3.12"
+dependencies = [
+    "ipykernel>=7.4.0",
+    "matplotlib==3.11.2",
+    "pandas==3.1.1",
+]
+
+[dependency-groups]
+dev = [
+    "pytest==9.2.0",
+    "ruff==0.17.6",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

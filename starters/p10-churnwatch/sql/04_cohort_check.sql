@@ -1,0 +1,8 @@
+-- What: the January 2026 sign-up cohort, months 0 to 6, to check one row of the cohort matrix
+-- Task: 8
+-- Run: duckdb -markdown -f churnwatch/sql/04_cohort_check.sql
+-- Reads: '~/pbi-data/churnwatch/customers.csv' and '~/pbi-data/churnwatch/usage_monthly.csv'
+-- Months since sign-up count month boundaries, as DAX DATEDIFF(..., MONTH) does: a sign-up on
+--   20 January and a usage month of 1 January give 0.
+-- TODO(task 8): one row per month since sign-up, 0 to 6: the distinct customers of the cohort with a
+--   usage row, and the retention % against month 0.

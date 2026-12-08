@@ -1,0 +1,19 @@
+// What: the three measures of the web-only model, for the Refresh check page
+// Task: P11 task 11
+// Model: SalesBoardLive.pbip (not SalesBoard.pbip). The measures live on the 'Monthly Files' table.
+// Run: open DAX query view in SalesBoardLive, paste the whole file, select Run, then Update model with changes.
+//
+// Lines        The number of sales lines loaded (one row of 'Monthly Files' is one line of a monthly file).
+// Amount       The value of those lines: quantity times price, line by line, then added up.
+//              Cancellation lines have a negative quantity, so they lower the amount.
+// Last Loaded  The latest 'Monthly Files'[Loaded At] in the filter: when that file's rows were last loaded.
+//
+// Proved by the DuckDB command in task 11's Stuck line: April to June 2010 is three files.
+// Check on the page: Lines of the three files add up to the DuckDB count; Amount to its sum.
+
+// TODO(task 11): DEFINE, then MEASURE 'Monthly Files'[Lines] that counts the rows.
+// TODO(task 11): MEASURE 'Monthly Files'[Amount], an iterator over 'Monthly Files' of Quantity times Price.
+// TODO(task 11): MEASURE 'Monthly Files'[Last Loaded] from the Loaded At column.
+
+// Task 11 step 9: one row per file.
+// TODO(task 11): EVALUATE SUMMARIZECOLUMNS by 'Monthly Files'[file] with "Lines" and "Amount".

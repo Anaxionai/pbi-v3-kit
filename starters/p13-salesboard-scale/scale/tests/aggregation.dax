@@ -1,0 +1,14 @@
+// What: Revenue and Revenue Fast side by side at three grains, to prove the aggregation table gives the same answers
+// Task: P13 task 12 (steps 6 to 8)
+// Model: scale/SalesBoardScale.pbip. Run: open DAX query view, paste the whole file and select Run;
+// then run each EVALUATE on its own in DAX Studio with Server Timings and Clear on Run (aggregation.md ## Hits).
+// Every pair must be equal in every row.
+
+// Query 1: by year.
+// TODO(task 12): EVALUATE SUMMARIZECOLUMNS by 'Date'[year] with "Revenue" and "Revenue Fast".
+
+// Query 2: by year and month.
+// TODO(task 12): EVALUATE SUMMARIZECOLUMNS by 'Date'[year] and 'Date'[month] with the same two columns.
+
+// Query 3: by product category.
+// TODO(task 12): EVALUATE SUMMARIZECOLUMNS by Product[category] with the same two columns.

@@ -1,0 +1,7 @@
+-- What: the 6 months around the churn drop: subscriptions ended by status, and payments by status
+-- Task: 10
+-- Run: duckdb -markdown -f churnwatch/sql/05_churn_drop.sql
+-- Reads: '~/pbi-data/churnwatch/subscriptions.csv' and '~/pbi-data/churnwatch/payments.csv'
+-- The months come from your Overview line chart (task 10, step 1): 3 before the drop and 3 from it.
+-- TODO(task 10): one row per month with the subscriptions ended as cancelled, expired and paused,
+--   and the payments with status paid, retried and failed.

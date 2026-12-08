@@ -1,0 +1,6 @@
+// What: lines and amount by calendar year and by fiscal year through the marked Date table
+// Task: P4 task 21
+// Run: open DAX query view in Power BI Desktop, paste the whole file and select Run.
+// Compare with sql/check_year_totals.sql.
+// TODO(task 21): EVALUATE lines and the sum of Sales[amount] by 'Date'[year].
+// TODO(task 21): a second EVALUATE by 'Date'[fiscal_year].

@@ -1,0 +1,9 @@
+// What: the field parameter table Measure Choice, kept as text, and a query that shows it
+// Task: P6 task 12
+// Run: open DAX query view in Power BI Desktop, paste the whole file and select Run.
+// Power BI makes the table (Modeling > New parameter > Fields); copy its DAX from the formula bar.
+// It lists Revenue, Orders, Customers and Average Order Value, in that order, and has no relationships.
+
+// TODO(task 12): the Measure Choice table's DAX from the formula bar, each line as a // comment.
+
+// TODO(task 12): EVALUATE the 'Measure Choice' table.

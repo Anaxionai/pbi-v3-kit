@@ -1,0 +1,13 @@
+// What: two test queries that prove the smaller model gives the same numbers as the baseline and as SQL on the raw files
+// Task: P13 task 9 (step 2); task 13 runs it again after the Tabular Editor script
+// Model: scale/SalesBoardScale.pbip. Run: open DAX query view, paste the whole file and select Run;
+// use the Result list under the grid to switch between the two results.
+// Columns in both queries: Revenue, Units and Orders, each rounded to 2 decimals (ROUND ( [Revenue], 2 )).
+// tests/same-results.sql returns the same columns at the same grain, so the rows can be compared one by one.
+
+// Query 1: by year.
+// TODO(task 9): EVALUATE SUMMARIZECOLUMNS by 'Date'[year], the three rounded columns, ordered by year.
+
+// Query 2: by country and year.
+// TODO(task 9): EVALUATE SUMMARIZECOLUMNS by Customer[country] and 'Date'[year], the three rounded columns,
+//   ordered by country, then year.

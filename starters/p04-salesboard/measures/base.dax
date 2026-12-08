@@ -1,0 +1,17 @@
+// What: the five base measures on Sales (display folder Base), evaluated by calendar year
+// Task: P4 task 24, 25
+// Run: open DAX query view in Power BI Desktop, paste the whole file and select Run.
+// Write each measure as MEASURE Sales[<Name>] = ... inside one DEFINE block, then one EVALUATE.
+// TODO(task 25): above each MEASURE line, a comment with its format and folder, for example -- Format: £#,0 | Folder: Base
+//
+// The measures, in this order:
+//   Revenue              the sum of Sales[amount]: sales and cancellations together (net)
+//   Units                the sum of Sales[quantity]
+//   Orders               distinct invoice_no, cancellations left out
+//   Customers            distinct customer_id with at least one line that is not a cancellation in the filter
+//                        context, without the unknown customer (key -1). Edge cases: the year filter must reach it,
+//                        and a customer who moved (two keys) counts once
+//   Average Order Value  Revenue divided by Orders
+//
+// TODO(task 24): DEFINE the five measures above.
+// TODO(task 24): EVALUATE all five with SUMMARIZECOLUMNS by 'Date'[year].

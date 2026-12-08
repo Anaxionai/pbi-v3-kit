@@ -1,0 +1,29 @@
+// What: three filtered measures on Sales (display folder Base), each tested under three filters
+// Task: P5 task 8
+// Run: open DAX query view in Power BI Desktop, paste the whole file and select Run.
+// Proved by sql/check_filtered_measures.sql (the four numbers by fiscal year).
+//
+// The file is one query: a DEFINE block with the three measures, then three EVALUATE statements.
+// Use the Result list under the grid to switch between the three results.
+//
+// Measures (all on Sales, all built on [Revenue] with CALCULATE):
+//   Gross Revenue      Revenue of the lines that are not cancellations (Sales[is_cancellation]).
+//   Cancelled Revenue  Revenue of the cancellation lines only: a negative amount.
+//   Revenue UK         Revenue of customers in the United Kingdom (Customer[country]).
+//                      On a country row other than the United Kingdom it must be blank, not the UK number.
+// Check in every row: Revenue = Gross Revenue + Cancelled Revenue.
+
+// TODO(task 8): DEFINE, then MEASURE Sales[Gross Revenue] with CALCULATE on Sales[is_cancellation].
+// TODO(task 8): MEASURE Sales[Cancelled Revenue], the same filter the other way round.
+// TODO(task 8): MEASURE Sales[Revenue UK] with CALCULATE on Customer[country]; after the first run, keep the outer filter with KEEPFILTERS.
+
+// Filter 1, whole data: one row.
+// TODO(task 8): EVALUATE a ROW of Revenue and the three measures.
+
+// Filter 2, by fiscal year.
+// TODO(task 8): EVALUATE SUMMARIZECOLUMNS by 'Date'[fiscal_year] with the same four columns, ordered by fiscal_year.
+
+// Filter 3, by country.
+// TODO(task 8): EVALUATE SUMMARIZECOLUMNS by Customer[country] with the same four columns, ordered by Revenue, largest first.
+
+// After Update model with changes: Display folder Base for the three measures (Model view, Properties).

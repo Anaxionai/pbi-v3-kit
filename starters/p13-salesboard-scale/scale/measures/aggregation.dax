@@ -1,0 +1,13 @@
+// What: the aggregation table Sales Agg and the measure Revenue Fast that reads it when it can
+// Task: P13 task 12 (step 5: copy the table expression and the measure here)
+// Model: scale/SalesBoardScale.pbip.
+// Sales Agg     A calculated table (Table view > Table tools > New table): one row per Sales[date_key] and
+//               Sales[is_cancellation], with the columns Amount (sum of amount) and Units (sum of quantity).
+//               Related many to one to 'Date'[date_key], single direction; hidden from the report.
+// Revenue Fast  Display folder Speed test. Uses Sales Agg when no Product, Customer or Sales column is filtered,
+//               and falls back to [Revenue] when one is. It must equal [Revenue] at every grain.
+// A calculated table cannot be added from DAX query view: write it in Table view, then copy it here as a comment block.
+
+// TODO(task 12): Sales Agg = the table expression, as a // comment block.
+// TODO(task 12): DEFINE, then MEASURE Sales[Revenue Fast] = the measure.
+// TODO(task 12): EVALUATE SUMMARIZECOLUMNS by 'Date'[year] with "Revenue" and "Revenue Fast".

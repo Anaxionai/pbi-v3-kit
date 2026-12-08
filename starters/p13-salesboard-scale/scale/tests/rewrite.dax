@@ -1,0 +1,12 @@
+// What: each slow measure next to its rewrite, to prove the rewrite returns the same results
+// Task: P13 task 11 (steps 5 to 7)
+// Model: scale/SalesBoardScale.pbip. Run: open DAX query view, paste the whole file and select Run.
+// One DEFINE block with every rewrite as "<name> v2"; then one EVALUATE per measure, old and new side by side.
+// Paste the results in the task's evidence.md. Any value that differs means the rewrite is wrong: fix it first.
+// Time the old and the new query in DAX Studio with Clear on Run (timings.md ## Rewrites).
+
+// TODO(task 11): DEFINE, then MEASURE Sales[<measure 1> v2] = the rewrite of the measure behind your slowest visual.
+// TODO(task 11): MEASURE Sales[<measure 2> v2] and MEASURE Sales[<measure 3> v2] the same way.
+
+// TODO(task 11): one EVALUATE per measure: the old measure and its v2 side by side, for example by 'Date'[year]
+//   (by Product[category] for a measure the year does not split well).
